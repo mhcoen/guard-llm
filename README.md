@@ -2,6 +2,12 @@
 
 <h1 align="center"><a href="https://vordur.ai/">Explore Vörður →</a></h1>
 
+Vörður began as an independent research project exploring the security of AI agents and the systems in which they operate. It has since evolved into commercially licensed enterprise security software.
+
+This repository contains public technical documentation and interactive demonstrations. The current implementation is proprietary and maintained privately.
+
+Visit [vordur.ai](https://vordur.ai) for product information, deployment options, and commercial inquiries.
+
 Vörður is a security system for AI agents that work with real data and real systems. Everything the model sees, keeps, touches, or sends is subject to institutional and regulatory policy, enforced deterministically and outside the model. Sensitive information stays in Vörður's custody: the model works with references, and the values themselves go only to recipients entitled to receive them. Each action an agent proposes is bound to a specific approval, checked again against current records at the moment it would take effect, and protected against duplicate execution, even with concurrent workers, interruptions, and retries. Throughout, Vörður tracks where every instruction and piece of data came from, and it detects attempts to exfiltrate data or tamper with an approval. **None of this depends on the model's cooperation, and every decision can be reconstructed afterward without exposing the data it protected.**
 
 Vörður is both an architecture and a working implementation of it. An institution runs the software on its own infrastructure, between the model and the systems the model can affect.
